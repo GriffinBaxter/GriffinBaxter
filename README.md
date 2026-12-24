@@ -1,9 +1,13 @@
 <p align="center">
-  <img src="assets/profile-header.svg" width="1000" alt="Griffin Baxter, Software Engineer in Christchurch, New Zealand">
+  <picture>
+    <img src="assets/profile-header.svg" width="1000" alt="Griffin Baxter, Software Engineer in Christchurch, New Zealand">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" width="1000" alt="" aria-hidden="true">
+  <picture>
+    <img src="assets/divider.svg" width="1000" alt="" aria-hidden="true">
+  </picture>
 </p>
 
 <p align="center">
