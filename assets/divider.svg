@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="18" viewBox="0 0 1000 18">
+<style>:root{--bg:#f4f2e9;--ink:#0e0e0e;--frame:#0e0e0e;--frame-opacity:0.82;--kicker:#4c5f08;--acid:#c8ff00;--rule:#0e0e0e;--rule-opacity:0.32;--rule-strong:#0e0e0e;--tag-bg:#f4f2e9;--tag-text:#33302a;--tag-border:#0e0e0e;--tag-border-opacity:0.34;--cta-bg:#0e0e0e;--cta-ink:#c8ff00;--cta-border:#0e0e0e;}@media (prefers-color-scheme: dark){:root{--bg:#0e0e0e;--ink:#f4f2e9;--frame:#f4f2e9;--frame-opacity:0.32;--kicker:#c8ff00;--acid:#c8ff00;--rule:#f4f2e9;--rule-opacity:0.30;--rule-strong:transparent;--tag-bg:#0e0e0e;--tag-text:#e6e3da;--tag-border:#f4f2e9;--tag-border-opacity:0.30;--cta-bg:#f4f2e9;--cta-ink:#0e0e0e;--cta-border:#f4f2e9;}}
+path { shape-rendering: geometricPrecision; }
+</style>
+
+<line x1="0" y1="9" x2="482" y2="9" stroke="var(--rule)" stroke-opacity="var(--rule-opacity)" stroke-width="1.2"/>
+<line x1="518" y1="9" x2="1000" y2="9" stroke="var(--rule)" stroke-opacity="var(--rule-opacity)" stroke-width="1.2"/>
+<rect x="495.5" y="4.5" width="9" height="9" fill="var(--acid)" stroke="var(--rule-strong)" stroke-width="1"/>
+
+</svg>
